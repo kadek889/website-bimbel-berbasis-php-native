@@ -1,0 +1,8 @@
+This is a placeholder. In production, replace with an actual default avatar image (PNG format, recommended size: 128x128px).
+
+You can use any default avatar from:
+- https://ui-avatars.com/
+- https://www.gravatar.com/
+- Or create your own
+
+Example: Download from https://ui-avatars.com/api/?name=User&background=4361ee&color=fff&size=128
